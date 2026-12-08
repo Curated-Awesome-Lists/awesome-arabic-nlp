@@ -52,6 +52,7 @@ Qutuf (قُطُوْف): An Arabic Morphological analyzer and Part-Of-Speech tagg
  Arabic support for textblob library.
 - [motazsaad/arabic-sentiment-analysis](https://github.com/motazsaad/arabic-sentiment-analysis) 🌟🌟
  Sentiment Analysis in Arabic tweets.
+- [shamy](https://github.com/omarelshamy25x/shamy) : Ten small dependency-free Python libraries for Arabic text, numbers, dates and tables — normalization, Arabizi conversion, spelling folding, vowel marks, clitics, digits, Hijri dates, relative time :books:
 
 ## Articles & Blogs
 
