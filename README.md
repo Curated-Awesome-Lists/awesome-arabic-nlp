@@ -30,6 +30,7 @@ Feel free to contribute to this awesome list by submitting a pull request or sug
 - [Hadith-Data-Sets](https://github.com/abdelrahmaan/Hadith-Data-Sets) : All Hadith With Tashkil and Without Tashkeel from the Nine Books that are 62,169 Hadith. :book:
 - [ar-php](https://github.com/khaled-alshamaa/ar-php) : Set of functionalities enable Arabic website developers to serve professional search, present, and process Arabic content in PHP :globe_with_meridians:
 - [Maha](https://github.com/TRoboto/Maha) : Maha is a text processing library specially developed to deal with Arabic text. :scroll:
+- [Basair Arabic Search](https://github.com/Hassan-Algohharey/basair-arabic-search) : Kotlin/JVM library for offline Arabic search on Android and desktop. Matches words across diacritics, tatweel, alef variants and Arabic or Persian digits.
 - [tajmeeaton](https://github.com/mobadarah/tajmeeaton) : تجميعة من المشاريع، وخصوصا مفتوحة المصدر، للنهوض باللغة العربية والأمة. 👨‍💻 👨‍🔬👨‍🏫🧕
 - [SOQAL](https://github.com/husseinmozannar/SOQAL) : Arabic Open Domain Question Answering System using Neural Reading Comprehension :question:
 - [Arabic-BERT](https://github.com/alisafaya/Arabic-BERT) : Arabic edition of BERT pretrained language models
