@@ -34,6 +34,8 @@ Feel free to contribute to this awesome list by submitting a pull request or sug
 - [SOQAL](https://github.com/husseinmozannar/SOQAL) : Arabic Open Domain Question Answering System using Neural Reading Comprehension :question:
 - [Arabic-BERT](https://github.com/alisafaya/Arabic-BERT) : Arabic edition of BERT pretrained language models
 - [ARBML/masader](https://github.com/ARBML/masader) 🌟🌟🌟  The largest public catalogue for Arabic NLP and speech datasets. Includes +500 datasets annotated with more than 25 attributes.
+- [MizanBench v2.0](https://github.com/abdulrahimiqbal/mizanbench) 🌟🌟🌟 100% deterministic, zero-LLM-judge Pan-GCC & Arabic reasoning benchmark (`360` public items across `18` domains: 6-nation GCC statutory math, 4-dialect Z3 logic, Arabic coding TCW detection, vocalized diacritics/morphology, `Ar-IFEval v2`, `% Arabic CoT` thought-language auditing, and RTL agentic prompt-injection defense; Apache-2.0). [Leaderboard](https://huggingface.co/spaces/MizanBench/Leaderboard) · [Dataset](https://huggingface.co/datasets/MizanBench/MizanBench-v2)
+- [Rolu-Arabic-9B-v2](https://huggingface.co/Rahimiqbal/Rolu-Arabic-9B-v2) 🌟🌟🌟 Apache-2.0 9B `bf16` LoRA on `Qwen/Qwen3.5-9B` trained with online DAPO-KL-GRPO; `#1 <=10B` on MizanBench v2.0 (`75.56%`), `99.98%` native Arabic `<think>`, `100%` RTL prompt-injection defense, and zero external Arabic/English forgetting.
 - [Qutuf/Qutuf](https://github.com/Qutuf/Qutuf) 🌟🌟🌟
 Qutuf (قُطُوْف): An Arabic Morphological analyzer and Part-Of-Speech tagger as an Expert System.
 - [motazsaad/process-arabic-text](https://github.com/motazsaad/process-arabic-text) 🌟🌟🌟
